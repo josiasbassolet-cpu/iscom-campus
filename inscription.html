@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <title>Inscription - iScom</title>
+</head>
+<body>
+    <header class="entete">
+        <img src="images/iscom_logo.jpg" alt="Logo iScom" class="logo-iscom">
+        <nav>
+            <p class="lien-navigation"><a href="accueil.html"> <span> <img src="images/accueil.jpeg" alt="Accueil" class="icone-navigation"></span>&nbsp;ACCUEIL</a></p>
+            <p class="lien-navigation"><a href="presentation.html"> <span><img src="images/presentation.jpeg" alt="Présentation" class="icone-navigation"></span>&nbsp;PRÉSENTATION</a></p>
+            <p class="lien-navigation"><a href="inscription.html"> <span><img src="images/inscription.jpeg" alt="Inscription" class="icone-navigation"></span>&nbsp;INSCRIPTION</a></p>
+            <p class="lien-navigation"><a href="mode de paiement.html"><span><img src="images/paiement.jpeg" alt="Mode de paiement" class="icone-navigation"></span>&nbsp;MODE DE PAIEMENT</a></p>
+        </nav>
+    </header>
+
+    <main>
+        <div class="fiche-inscription" id="fiche-principale">
+            <h1>Fiche d'inscription</h1>
+            <h2>Veuillez renseigner toutes vos informations</h2>
+        </div>
+
+        <div class="conteneur-formulaire">
+            <form id="formulaire-principal" action="traitement-inscription.php" method="POST" enctype="multipart/form-data">
+                <div class="conteneur-champs">
+                    <div class="sous-conteneur-champs">
+                        <div class="groupe-champ">
+                            <label for="nom-etudiant">Nom :</label>
+                            <input type="text" id="nom-etudiant" name="nom" placeholder="Nom de l'étudiant" required>
+                        </div>
+
+                        <div class="groupe-champ">
+                            <label for="prenom-etudiant">Prénom(s) :</label>
+                            <input type="text" id="prenom-etudiant" name="prenom" placeholder="Prénom de l'étudiant" required>
+                        </div>
+
+                        <div class="groupe-champ">
+                            <label for="date-naissance">Date de naissance :</label>
+                            <input type="date" id="date-naissance" name="date_naissance" required>
+                        </div>
+
+                        <div class="groupe-champ">
+                            <label for="lieu-naissance">Lieu de naissance :</label>
+                            <input type="text" id="lieu-naissance" name="lieu_naissance" placeholder="Lieu de naissance" required>
+                        </div>
+
+                        <div class="groupe-champ">
+                            <label>Téléphone :</label>
+                            <div class="groupe-telephone">
+                                <input type="text" name="indicatif" value="+226" size="4" readonly>
+                                <input type="tel" name="telephone" placeholder="70 70 25 25" size="12" required>
+                            </div>
+                        </div>
+
+                        <div class="groupe-champ">
+                            <label for="email-etudiant">Adresse e-mail :</label>
+                            <input type="email" id="email-etudiant" name="email" placeholder="exemple@gmail.com" size="30" required>
+                        </div>
+
+                        <div class="groupe-champ">
+                            <label>Sexe :</label>
+                            <div class="groupe-radio">
+                                <input type="radio" name="sexe" id="sexe-homme" value="Masculin"> 
+                                <label for="sexe-homme">Masculin</label>
+                                <input type="radio" name="sexe" id="sexe-femme" value="Feminin"> 
+                                <label for="sexe-femme">Féminin</label>
+                            </div>
+                        </div>
+
+                        <div class="groupe-champ">
+                            <label for="ville-etudiant">Ville :</label>
+                            <select id="ville-etudiant" name="ville" required>
+                                <option value="">Sélectionnez une ville</option>
+                                <option value="OUAGADOUGOU">OUAGADOUGOU</option>
+                                <option value="BOBO DIOULASSO">BOBO DIOULASSO</option>
+                                <option value="KOUDOUGOU">KOUDOUGOU</option>
+                                <option value="BANFORA">BANFORA</option>
+                                <option value="KAYA">KAYA</option>
+                            </select>
+                        </div>
+
+                        <div class="groupe-champ">
+                            <label for="fichier-attestation">Attestation de participation à l'immersion patriotique :</label>
+                            <input type="file" id="fichier-attestation" name="attestation" accept=".pdf,.jpg,.png">
+                            <small>Format PDF, JPG ou PNG (max 5 Mo)</small>
+                        </div>
+
+                        <div class="groupe-champ groupe-boutons">
+                            <input type="submit" name="approuver" id="bouton-valider" value="S'inscrire">
+                            <input type="reset" value="Effacer">
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>
+            Campus ISCOM Ouaga - Situation géographique : immeuble BOA 1878, avenue de la Dignité, secteur n°25, adt n°6 BP 295 Ouagadougou, CMS11<br>
+            Tél : 00226 56 91 75 75 / 00226 72 83 05 05
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

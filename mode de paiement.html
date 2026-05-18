@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Présentation - Campus iScom</title>
+    <link rel="stylesheet" type="text/css" href="style.css"/>  
+</head>
+<body>
+    <header class="entete">
+        <img src="images/iscom_logo.jpg" alt="Logo iScom" class="logo-iscom">
+        <nav>
+            <p class="lien-navigation"><a href="accueil.html"> <span><img src="images/accueil.jpeg" alt="Accueil" class="icone-navigation"></span>&nbsp;ACCUEIL</a></p>
+            <p class="lien-navigation"><a href="presentation.html"> <span><img src="images/presentation.jpeg" alt="Présentation" class="icone-navigation"></span>&nbsp;PRÉSENTATION</a></p>
+            <p class="lien-navigation"><a href="inscription.html"> <span><img src="images/inscription.jpeg" alt="Inscription" class="icone-navigation"></span>&nbsp;INSCRIPTION</a></p>
+            <p class="lien-navigation"><a href="mode de paiement.html"><span><img src="images/paiement.jpeg" alt="Mode de paiement" class="icone-navigation"></span>&nbsp;MODE DE PAIEMENT</a></p>
+        </nav>
+    </header>
+
+    <main>
+        <div class="conteneur-presentation">
+            <div class="section-hero-presentation">
+                <h1>Le Campus ISCOM Ouagadougou</h1>
+                <p class="texte-description">
+                    Le campus iScom a été créé en 2017 et a accueilli la première promotion en 2018.<br>
+                    Il compte au total 78 étudiants(es) répartis en deux filières donc 4 spécialités.<br>
+                    Ces étudiants(es) sont disciplinés et suivent les règles suivantes : le port des tenues du campus est obligatoire, 
+                    le respect des enseignants et des membres de l'administration.
+                </p>
+            </div>
+
+           
+            <div class="conteneur-tableaux">
+                <h2>Frais de scolarité pour les étudiants nationaux</h2>
+                <h3>Licence (1ère année, 2ème année, 3ème année)</h3>
+                <div class="selecteur-niveau">
+                    <label for="niveau-licence"><strong>Sélectionnez votre niveau :</strong></label>
+                    <select name="niveau_licence" id="niveau-licence">
+                        <option value="l1">Licence 1ère année (L1)</option>
+                        <option value="l2">Licence 2ème année (L2)</option>
+                        <option value="l3">Licence 3ème année (L3)</option>
+                    </select>
+                </div>
+
+                <!-- Tableau des frais par niveau -->
+                <table class="tableau-frais-scolarite">
+                    <caption>Programme de licence académique</caption>
+                    <thead>
+                        <tr>
+                            <th>Niveau</th>
+                            <th>Frais total annuels</th>
+                            <th>Observation</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>L1</td>
+                            <td>480 000 FCFA</td>
+                            <td>Première inscription universitaire</td>
+                        </tr>
+                        <tr>
+                            <td>L2</td>
+                            <td>480 000 FCFA</td>
+                            <td>Réinscription</td>
+                        </tr>
+                        <tr>
+                            <td>L3</td>
+                            <td>480 000 FCFA</td>
+                            <td>Année de diplôme accompagnée d'une soutenance</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Tableau modalités de paiement -->
+                <table class="tableau-modalites-paiement">
+                    <caption>Modalité de paiement échelonné (5 versements)</caption>
+                    <thead>
+                        <tr>
+                            <th>Versement</th>
+                            <th>Détail des paiements</th>
+                            <th>Montant</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1er versement</td>
+                            <td>Inscription administrative + 1er versement de la scolarité</td>
+                            <td>200 000 FCFA<br><small>(30 000 + 170 000)</small></td>
+                        </tr>
+                        <tr>
+                            <td>2ème versement</td>
+                            <td>À payer avant le 31 janvier</td>
+                            <td>70 000 FCFA</td>
+                        </tr>
+                        <tr>
+                            <td>3ème versement</td>
+                            <td>À payer avant le 28 février</td>
+                            <td>70 000 FCFA</td>
+                        </tr>
+                        <tr>
+                            <td>4ème versement</td>
+                            <td>À payer avant le 31 mars</td>
+                            <td>70 000 FCFA</td>
+                        </tr>
+                        <tr>
+                            <td>5ème versement</td>
+                            <td>À payer avant le 30 avril</td>
+                            <td>70 000 FCFA</td>
+                        </tr>
+                        <tr class="ligne-total">
+                            <td><strong>Total à payer</strong></td>
+                            <td></td>
+                            <td><strong>480 000 FCFA</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="bloc-informations-importantes">
+                    <h4>Informations importantes</h4>
+                    <ul>
+                        <li>Les frais sont identiques pour L1, L2 et L3</li>
+                        <li>Le premier versement doit être effectué pour valider l'inscription</li>
+                        <li>Des facilités de paiement peuvent être accordées sur demande motivée</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>
+            Campus ISCOM Ouaga - Situation géographique : immeuble BOA 1878, avenue de la Dignité, secteur n°25, adt n°6 BP 295 Ouagadougou, CMS11<br>
+            Tél : 00226 56 91 75 75 / 00226 72 83 05 05
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
